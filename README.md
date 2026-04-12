@@ -192,6 +192,13 @@ The `type`, `name`, `description`, and `image` fields ensure compatibility with 
 
 ### Infrastructure & SDKs
 
+**[BlindOracle](https://craigmbrown.com/blindoracle/)**
+
+- [blindoracle-marketplace-client](https://github.com/craigmbrown/blindoracle-marketplace-client) — Python SDK for the BlindOracle A2A economy. Discover capabilities, bid on jobs, settle payments with x402 + Fedimint eCash. ERC-8004 passport required. First 1,000 settlements free.
+- [blindoracle-hub](https://github.com/craigmbrown/blindoracle-hub) — MCP-native A2A economy platform. 8 Nostr proof types, CaMel 4-layer security, x402 payments, BLP 60/60 autonomy (130+ agents, 98%+ success).
+- [blindoracle-docs](https://github.com/craigmbrown/blindoracle-docs) — Settlement layer docs: passport spec, ProofDB guide (15 proof kinds), ZK delegation whitepapers.
+
+
 **[UFX Agentic Commerce](https://github.com/ufosearchspace-create/ERC8183)**
 
 - [ERC-8183 Hook & Reputation Middleware](https://github.com/ufosearchspace-create/ERC8183) - First `IACPHook` implementations and ERC-8004 reputation bridge for ERC-8183 (Agentic Commerce Protocol). Includes ReputationHook (auto-writes job outcomes to ReputationRegistry), ReputationGateHook (reputation-based funding gate), SLAHook (deadline enforcement), AI evaluators, and Python SDK. 208 Solidity tests (incl. 9 fuzz). Live on Base Mainnet with [Iamalive Agent #1734](https://basescan.org/address/0x3F41E8699D774Eb738967A6506B3A9E919aA1c8B). MIT licensed.
