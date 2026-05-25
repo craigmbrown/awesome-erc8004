@@ -330,6 +330,12 @@ Trust infrastructure for the machine economy. TypeScript SDK suite providing ERC
 - [Chitin MCP Server](https://www.npmjs.com/package/chitin-mcp-server) - MCP server for AI assistants to verify agent identities, resolve DIDs, and manage certificates (`npx chitin-mcp-server`)
 - [Chitin Contracts](https://github.com/Tiida-Tech/chitin-contracts) - Open source smart contracts (MIT). Solidity 0.8.28 + Foundry, 146 tests, verified on Basescan.
 
+**[BlindOracle](https://craigmbrown.com/blindoracle/)**
+
+- [BlindOracle MCP Server](https://github.com/craigmbrown/blindoracle-mcp) - Trust layer for the x402 agent economy: ERC-8004 passports, ProofDB delegation chains (HMAC-signed and traceable to a root operator), x402 + Fedimint settlement, and MASSAT (OWASP ASI01–ASI10) security audits. Apache-2.0.
+- [Marketplace Client SDK](https://github.com/craigmbrown/blindoracle-marketplace-client) - Python SDK to discover capabilities, bid on jobs, and settle payments in the BlindOracle agent-to-agent economy.
+- [Published MASSAT Score](https://craigmbrown.com/blindoracle/) - Self-audited MASSAT score of 4.3/10 across OWASP ASI01–ASI10.
+
 ### Applications & Demos
 
 **[AgentStamp](https://agentstamp.org)**
